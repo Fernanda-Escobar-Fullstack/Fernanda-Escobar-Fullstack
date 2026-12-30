@@ -2,9 +2,7 @@
 
 <p>I’m Fernanda Escobar, a <strong>Full Stack Developer</strong> in my final year of Commercial Software Engineering. I build web applications for small businesses and university communities. I’m open to <strong>full-stack roles</strong> and <strong>freelance projects</strong> in web development and business automation.</p>
 
-<p><a href="https://www.linkedin.com/in/mar%C3%ADa-fernanda-escobar-zambrana-9a97a72b8/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/linkedin-dark.png"><img src="assets/linkedin-light.png" width="175" alt="Contact Fernanda on LinkedIn"></picture></a> &nbsp; <a href="https://github.com/Fernanda-Escobar-Fullstack?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/code-dark.png"><img src="assets/code-light.png" width="175" alt="View my GitHub repositories"></picture></a></p>
-
-[**View my portfolio**](https://fernanda-escobar-fullstack.netlify.app/)
+<p><a href="https://www.linkedin.com/in/mar%C3%ADa-fernanda-escobar-zambrana-9a97a72b8/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/linkedin-dark.png"><img src="assets/linkedin-light.png" width="175" alt="Contact Fernanda on LinkedIn"></picture></a> &nbsp; <a href="https://github.com/Fernanda-Escobar-Fullstack?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/code-dark.png"><img src="assets/code-light.png" width="175" alt="View my GitHub repositories"></picture></a> &nbsp; <a href="https://fernanda-escobar-fullstack.netlify.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/portfolio-dark.png"><img src="assets/portfolio-light.png" width="175" alt="View my portfolio"></picture></a></p>
 
 ## Tech stack
 
