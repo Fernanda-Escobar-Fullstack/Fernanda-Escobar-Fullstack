@@ -4,7 +4,7 @@
 
 <p><a href="https://www.linkedin.com/in/mar%C3%ADa-fernanda-escobar-zambrana-9a97a72b8/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/linkedin-dark.png"><img src="assets/linkedin-light.png" width="175" alt="Contact Fernanda on LinkedIn"></picture></a> &nbsp; <a href="https://github.com/Fernanda-Escobar-Fullstack?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/code-dark.png"><img src="assets/code-light.png" width="175" alt="View my GitHub repositories"></picture></a></p>
 
-<!-- Add the portfolio link here when the website is live. -->
+[**View my portfolio**](https://fernanda-escobar-fullstack.netlify.app/)
 
 ## Tech stack
 
